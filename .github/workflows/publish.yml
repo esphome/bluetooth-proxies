@@ -19,5 +19,5 @@ jobs:
     # non-prerelease). The firmware directory defaults to the repository
     # name singularized (e.g. rf-proxies -> rf-proxy); set a
     # FIRMWARE_DIRECTORY repository variable to override it.
-    uses: esphome/workflows/.github/workflows/publish-firmware-to-r2.yml@7f0b0f230ba1b9fa1361e699b3a2043c92f0d3f3  # 2026.11.1
+    uses: esphome/workflows/.github/workflows/publish-firmware-to-r2.yml@d15f17137d75eb3dd525f0d06ba531f93687bffc  # 2026.12.3
     secrets: inherit

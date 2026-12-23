@@ -27,7 +27,7 @@ jobs:
     # remaining devices each publish their own manifest via the empty-named
     # group. `groups` requires files to be listed explicitly — it is not
     # auto-discovered, since discovery would sweep every config into one group.
-    uses: esphome/workflows/.github/workflows/build-to-draft-release.yml@7f0b0f230ba1b9fa1361e699b3a2043c92f0d3f3  # 2026.11.1
+    uses: esphome/workflows/.github/workflows/build-to-draft-release.yml@d15f17137d75eb3dd525f0d06ba531f93687bffc  # 2026.12.3
     with:
       esphome-version: 2026.10.2
       groups: |
