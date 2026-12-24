@@ -38,6 +38,7 @@ body:
       options:
         - esp32-generic
         - esp32-generic-c3
+        - esp32-generic-c5
         - esp32-generic-c6
         - esp32-generic-s3
         - gl-s10

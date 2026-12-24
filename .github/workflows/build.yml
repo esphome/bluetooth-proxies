@@ -37,6 +37,7 @@ jobs:
             "files": [
               "esp32-generic/esp32-generic.factory.yaml",
               "esp32-generic/esp32-generic-c3.factory.yaml",
+              "esp32-generic/esp32-generic-c5.factory.yaml",
               "esp32-generic/esp32-generic-c6.factory.yaml",
               "esp32-generic/esp32-generic-s3.factory.yaml"
             ]
